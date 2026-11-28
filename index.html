@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eye for Design | Home, Party &amp; Holiday Staging in San Jose &amp; El Dorado Hills</title>
+<meta name="description" content="Eye for Design offers home, party and holiday staging in San Jose, CA and El Dorado Hills, CA. Book a free consult.">
+<meta property="og:title" content="Eye for Design">
+<meta property="og:description" content="Home, party and holiday staging in San Jose, CA and El Dorado Hills, CA.">
+<meta property="og:image" content="/images/logo.png">
+<link rel="icon" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<style>
+:root{--navy:#15214F;--navy-2:#1E2C63;--navy-3:#0E1738;--gold:#D4AF6B;--gold-dark:#8A6A2E;--cream:#F7F3EC;--sand:#EFE8DB;--line:#E6DFD2;--ink:#3A4468}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Jost,system-ui,sans-serif;color:var(--navy);background:var(--cream)}
+img{max-width:100%;display:block}
+a{color:var(--navy)}a:hover{color:var(--gold-dark)}
+.wrap{max-width:1200px;margin:0 auto}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.eyebrow{margin:0;color:var(--gold-dark);font-size:14px;letter-spacing:4px;text-transform:uppercase}
+.on-dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0}
+h2{font-size:clamp(36px,4.5vw,54px);line-height:1.1}
+section{padding:112px 32px}
+.head{display:flex;flex-direction:column;gap:14px;text-align:center;align-items:center;margin-bottom:56px}
+.btn{display:inline-block;text-decoration:none;padding:16px 30px;border-radius:999px;font-size:16px;font-weight:500}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#E0C08A;color:var(--navy)}
+.btn-line{border:1.5px solid var(--cream);color:var(--cream);font-weight:400}.btn-line:hover{background:var(--cream);color:var(--navy)}
+header{background:var(--navy);color:var(--cream)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 32px}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;color:var(--cream);text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.links a{color:var(--cream);text-decoration:none;padding:12px 0}.links a:hover{color:var(--gold)}
+.links .btn{padding:12px 22px;font-size:14px}
+.hero{background:var(--navy);color:var(--cream);padding:32px 32px 112px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.hero-text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(44px,6vw,76px);line-height:1.05}
+.hero p.lead{margin:0;font-size:19px;line-height:1.6;color:#D9DDEA;max-width:520px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+.hero-logo{flex:1.4 1 460px;min-width:0;display:flex;justify-content:center}
+.hero-logo img{width:100%;max-width:760px;margin:-40px 0;height:auto}
+@media (max-width:900px){.hero-logo img{width:100%;margin:-20px 0}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card-body{padding:32px;display:flex;flex-direction:column;gap:16px}
+.card h3{font-size:32px;font-weight:600}
+.card p{margin:0;font-size:17px;line-height:1.65;color:var(--ink)}
+.card .quote{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-dark)}
+.how{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+.step{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.step .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;line-height:1;color:var(--gold-dark)}
+.step h3{font-family:Jost,system-ui,sans-serif;font-size:20px;font-weight:500}
+.step p{margin:0;font-size:17px;line-height:1.6;color:var(--ink);max-width:320px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.gallery figcaption{font-size:15px;color:var(--ink)}
+.about{background:var(--sand)}
+.about .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.about-photo{flex:1 1 380px;min-width:0;display:flex;justify-content:center}
+.about-photo img{width:100%;max-width:460px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:6px}
+.about-text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.about-text p{margin:0;font-size:18px;line-height:1.7;color:var(--ink)}
+.about-text p.pull{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:1.4;color:var(--navy)}
+.contact{background:var(--navy);color:var(--cream)}
+.contact .wrap{max-width:760px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.field{display:flex;flex-direction:column;gap:8px}
+.full{grid-column:1/-1}
+label{font-size:14px;letter-spacing:1px}
+input,select,textarea{padding:14px 16px;border-radius:4px;border:1px solid #5A6797;background:var(--navy-2);color:var(--cream);font:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+textarea{resize:vertical}
+button{grid-column:1/-1;justify-self:center;background:var(--gold);color:var(--navy);border:0;padding:16px 40px;border-radius:999px;font:inherit;font-size:16px;font-weight:500;cursor:pointer}
+button:hover{background:#E0C08A}
+button:disabled{opacity:.6;cursor:wait}
+.hp{display:none}
+.form-note{grid-column:1/-1;text-align:center;font-size:15px;color:#C9CEDD;margin:0}
+.form-note a{color:var(--cream)}
+footer{background:var(--navy-3);color:#C9CEDD;padding:40px 32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:15px}
+footer .brand{font-size:22px}
+footer .info{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+footer a{color:var(--cream);padding:12px 0}
+@media (max-width:640px){section{padding:80px 20px}.hero{padding:24px 20px 80px}nav{padding:16px 20px}.links{gap:18px}}
+</style>
+</head>
+<body>
+
+<header>
+<nav class="wrap" aria-label="Main">
+<a href="#top" class="brand">Eye for Design</a>
+<div class="links">
+<a href="#services">Services</a>
+<a href="#how">How it works</a>
+<a href="#gallery">Our work</a>
+<a href="#about">About</a>
+<a href="#contact" class="btn btn-gold">Book a consult</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="top" class="hero on-dark">
+<div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">Home · Party · Holiday Staging</p>
+<h1>Every room, styled for the moment that matters.</h1>
+<p class="lead">We stage homes to sell, set the scene for your parties, and bring the holidays to life, so your space looks its very best.</p>
+<div class="hero-btns">
+<a href="#contact" class="btn btn-gold">Book a free consult</a>
+<a href="#services" class="btn btn-line">See our services</a>
+</div>
+</div>
+<div class="hero-logo">
+<img src="/images/logo.png" alt="Eye for Design logo: a house outline with an eye inside" width="800" height="600">
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">What we do</p>
+<h2>Three ways we bring a space to life</h2>
+</div>
+<div class="cards">
+<article class="card">
+<img src="/images/bedroom-bed.jpg" alt="Styled bedroom with pink pillows and framed abstract art over a tufted headboard" loading="lazy">
+<div class="card-body">
+<h3>Home Staging</h3>
+<p>Selling your home? We arrange furniture, light and decor so buyers can picture themselves living there.</p>
+<p class="quote">Contact for a quote</p>
+</div>
+</article>
+<article class="card">
+<img src="/images/spring.jpg" alt="Spring luncheon table with pink roses, pink napkins and green plates" loading="lazy">
+<div class="card-body">
+<h3>Party Staging</h3>
+<p>Birthdays, showers, dinners and more. We design the look and set it up, so you can enjoy your guests.</p>
+<p class="quote">Contact for a quote</p>
+</div>
+</article>
+<article class="card">
+<img src="/images/thanksgiving.jpg" alt="Thanksgiving appetizer table with pumpkins, candles, autumn leaves and a turkey chip bowl" loading="lazy">
+<div class="card-body">
+<h3>Holiday Staging</h3>
+<p>Trees, mantels, tables and doorways. We bring the season into your home and take it down when it ends.</p>
+<p class="quote">Contact for a quote</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="how" class="how">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">How it works</p>
+<h2>Simple from start to finish</h2>
+</div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Free consult</h3><p>Tell us about your space and your goals. We listen and look.</p></div>
+<div class="step"><div class="num">2</div><h3>Your design plan</h3><p>We share a simple plan and price, so you know exactly what to expect.</p></div>
+<div class="step"><div class="num">3</div><h3>We style it</h3><p>We bring everything in and set it up. You walk into a finished space.</p></div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Our work</p>
+<h2>Spaces we've styled</h2>
+</div>
+<div class="gallery">
+<figure><img src="/images/bedroom-bed.jpg" alt="Bedroom styling" loading="lazy"><figcaption>Bedroom styling</figcaption></figure>
+<figure><img src="/images/bedroom-nightstand.jpg" alt="Bedroom corner and nightstand" loading="lazy"><figcaption>Bedroom corner and nightstand</figcaption></figure>
+<figure><img src="/images/bedroom-dresser.jpg" alt="Dresser styling with plants" loading="lazy"><figcaption>Dresser styling with plants</figcaption></figure>
+<figure><img src="/images/patio.jpg" alt="Patio makeover" loading="lazy"><figcaption>Patio makeover</figcaption></figure>
+<figure><img src="/images/derby.jpg" alt="Kentucky Derby party" loading="lazy"><figcaption>Kentucky Derby party</figcaption></figure>
+<figure><img src="/images/spring.jpg" alt="Spring luncheon" loading="lazy"><figcaption>Spring luncheon</figcaption></figure>
+<figure><img src="/images/gameday.jpg" alt="Game day party" loading="lazy"><figcaption>Game day party</figcaption></figure>
+<figure><img src="/images/thanksgiving.jpg" alt="Thanksgiving appetizers" loading="lazy"><figcaption>Thanksgiving appetizers</figcaption></figure>
+<figure><img src="/images/christmas.jpg" alt="Christmas gathering" loading="lazy"><figcaption>Christmas gathering</figcaption></figure>
+<figure><img src="/images/halloween.jpg" alt="Halloween dinner party" loading="lazy"><figcaption>Halloween dinner party</figcaption></figure>
+<figure><img src="/images/stpatricks.jpg" alt="St. Patrick's Day spread" loading="lazy"><figcaption>St. Patrick's Day spread</figcaption></figure>
+<figure><img src="/images/easter.jpg" alt="Easter place setting" loading="lazy"><figcaption>Easter place setting</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="wrap">
+<div class="about-photo">
+<img src="/images/about.jpg" alt="Alayna, founder of Eye for Design, smiling on a white porch with a garden behind her" loading="lazy">
+</div>
+<div class="about-text">
+<p class="eyebrow">About us</p>
+<h2>Where it all began</h2>
+<p>It all started when I was five years old. My dad had come home from surgery the day before, and my mom was hosting Thanksgiving dinner for 25 guests. She was cooking every dish while also caring for my dad, and I wanted to help.</p>
+<p>So I offered to set the dining room table. My mom said yes, and I recruited my eight-year-old sister as my assistant. We gathered fallen leaves and acorns from the yard, rounded up every festive decoration we could find, and pulled out a matching set of cloth napkins. Piece by piece, the table came to life, and before we knew it, we had created something beautiful.</p>
+<p class="pull">It was at that moment I knew I had an eye for design.</p>
+<p>Serving homes and events in San Jose, CA and El Dorado Hills, CA.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact on-dark">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Let's talk</p>
+<h2>Book your free consult</h2>
+</div>
+<form id="consult-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="7548a9a6-b81f-4979-ad28-9c9bbf758247">
+<input type="hidden" name="subject" value="New consult request from your website">
+<input type="hidden" name="from_name" value="Eye for Design website">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="field"><label for="nm">Your name</label><input id="nm" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="ph">Phone (optional)</label><input id="ph" name="phone" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="sv">What do you need?</label>
+<select id="sv" name="service"><option>Home staging</option><option>Party staging</option><option>Holiday staging</option></select></div>
+<div class="field full"><label for="msg">Tell us about your space</label><textarea id="msg" name="message" rows="4"></textarea></div>
+<button type="submit" id="send">Send request</button>
+<p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="brand">Eye for Design</span>
+<div class="info"><span>Serving San Jose, CA &amp; El Dorado Hills, CA</span></div>
+</div>
+</footer>
+
+<script>
+var form = document.getElementById('consult-form');
+var statusEl = document.getElementById('form-status');
+var sendBtn = document.getElementById('send');
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  sendBtn.disabled = true;
+  statusEl.textContent = 'Sending...';
+  fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      if (data.success) { form.reset(); statusEl.textContent = "Thank you! We got your request and will be in touch soon."; }
+      else { statusEl.textContent = 'Sorry, something went wrong. Please try again.'; }
+    })
+    .catch(function () { statusEl.textContent = 'Sorry, something went wrong. Please try again.'; })
+    .finally(function () { sendBtn.disabled = false; });
+});
+</script>
+</body>
+</html>
