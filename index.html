@@ -33,14 +33,15 @@ section{padding:112px 32px}
 .btn-line{border:1.5px solid var(--cream);color:var(--cream);font-weight:400}.btn-line:hover{background:var(--cream);color:var(--navy)}
 header{background:var(--royal);color:var(--cream)}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 32px}
+.brand-logo{display:inline-flex;align-items:center}.brand-logo img{height:72px;width:auto;display:block}
 .brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;color:var(--cream);text-decoration:none}
 .links{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:14px;letter-spacing:2px;text-transform:uppercase}
 .links a{color:var(--cream);text-decoration:none;padding:12px 0}.links a:hover{color:var(--gold)}
 .links .btn{padding:12px 22px;font-size:14px}
 .hero{background:var(--royal);color:var(--cream);padding:32px 32px 112px}
 .hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
-.hero-text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.hero h1{font-size:clamp(44px,6vw,76px);line-height:1.05}
+.hero-text{flex:1 1 100%;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(40px,4.8vw,88px);line-height:1.05;max-width:none}
 .hero p.lead{margin:0;font-size:19px;line-height:1.6;color:#D9DDEA;max-width:520px}
 .hero-btns{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
 .hero-logo{flex:1.4 1 460px;min-width:0;display:flex;justify-content:center}
@@ -90,14 +91,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 footer .brand{font-size:22px}
 footer .info{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
 footer a{color:var(--cream);padding:12px 0}
-@media (max-width:640px){section{padding:80px 20px}.hero{padding:24px 20px 80px}nav{padding:16px 20px}.links{gap:18px}}
+@media (max-width:640px){section{padding:80px 20px}.hero{padding:24px 20px 80px}nav{padding:16px 20px}.brand-logo img{height:56px}.links{gap:18px}}
 </style>
 </head>
 <body>
 
 <header>
 <nav class="wrap" aria-label="Main">
-<a href="#top" class="brand">Eye for Design</a>
+<a href="#top" class="brand brand-logo"><img src="/logo.png" alt="Eye for Design" width="990" height="518"></a>
 <div class="links">
 <a href="#services">Services</a>
 <a href="#how">How it works</a>
@@ -119,9 +120,6 @@ footer a{color:var(--cream);padding:12px 0}
 <a href="#contact" class="btn btn-gold">Book a free consult</a>
 <a href="#services" class="btn btn-line">See our services</a>
 </div>
-</div>
-<div class="hero-logo">
-<img src="/logo.png" alt="Eye for Design logo with a blue eye in the O. Home, party and holiday staging." width="990" height="518">
 </div>
 </div>
 </section>
