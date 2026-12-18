@@ -297,5 +297,28 @@ document.querySelectorAll('.folders .folder').forEach(function(x){x.classList.to
 document.querySelectorAll('.gallery figure').forEach(function(fig){fig.hidden=!(f==='all'||fig.getAttribute('data-folder')===f)});
 })});
 </script>
+
+<!-- TEMPORARY gradient picker for preview only -->
+<div id="gpick" style="position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:99;background:#FFFDFB;border:1px solid #EAD9D2;box-shadow:0 6px 20px rgba(61,46,46,.18);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;max-width:94vw;font-family:Jost,sans-serif">
+<span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7A4E44;margin-right:4px">Try a background:</span>
+</div>
+<script>
+(function(){
+var g=[
+["1","linear-gradient(160deg,#F6E8E4 0%,#F3E2DA 55%,#EADBC8 100%)"],
+["2","linear-gradient(135deg,#F8ECE8 0%,#EFCFC6 50%,#EBD3B4 100%)"],
+["3","radial-gradient(ellipse at 50% 38%,#FFF9F6 0%,#F5E2DC 45%,#E6CDB8 100%)"],
+["4","radial-gradient(circle at 12% 18%,rgba(232,190,180,.85),transparent 42%),radial-gradient(circle at 88% 25%,rgba(234,212,186,.95),transparent 45%),radial-gradient(circle at 70% 100%,rgba(222,180,168,.75),transparent 50%),radial-gradient(circle at 20% 95%,rgba(240,222,200,.9),transparent 45%),#F8EEEA"],
+["5","linear-gradient(115deg,#EADBC8 0%,#F8EFE6 18%,#E6CFB4 34%,#F6E8DC 50%,#E9D4BD 66%,#FAF2EA 82%,#E4CCB2 100%)"],
+["6","radial-gradient(circle at 100% 0%,rgba(212,176,106,.45),transparent 50%),radial-gradient(circle at 0% 100%,rgba(185,135,122,.38),transparent 55%),#F6E8E4"]];
+var box=document.getElementById('gpick'),hero=document.querySelector('.hero'),btns=[];
+g.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.textContent=x[0];
+b.setAttribute('aria-label','Background option '+x[0]);
+b.style.cssText='grid-column:auto;justify-self:auto;width:44px;height:44px;padding:0;font-size:16px;letter-spacing:0;border:1px solid #3D2E2E;background:#fff;color:#3D2E2E';
+b.onclick=function(){hero.style.background=x[1];btns.forEach(function(o){o.style.background='#fff';o.style.color='#3D2E2E'});b.style.background='#3D2E2E';b.style.color='#F6E8E4';};
+btns.push(b);box.appendChild(b);});
+btns[0].click();
+})();
+</script>
 </body>
 </html>
