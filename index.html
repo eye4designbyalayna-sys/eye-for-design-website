@@ -96,6 +96,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 footer .brand{font-size:38px;color:var(--blush)}
 footer .info{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
 @media (max-width:640px){section{padding:80px 20px}.hero{padding:48px 20px 80px}nav{padding:16px 20px;justify-content:center}.brand-logo .script{font-size:44px}.links{gap:18px;justify-content:center}}
+.logo-wrap{position:relative;display:inline-block;padding:0 40px}
+.spark{position:absolute;fill:#C8A27A;animation:twinkle 2.8s ease-in-out infinite}
+.spark.s1{width:34px;top:4%;left:2%}
+.spark.s2{width:16px;top:30%;left:-1%;fill:var(--rose);animation-delay:.6s}
+.spark.s3{width:22px;bottom:8%;left:10%;animation-delay:1.2s}
+.spark.s4{width:38px;top:-4%;right:4%;animation-delay:.3s}
+.spark.s5{width:18px;top:34%;right:-1%;fill:var(--rose);animation-delay:1.5s}
+.spark.s6{width:24px;bottom:4%;right:12%;animation-delay:.9s}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.45;transform:scale(.7) rotate(20deg)}}
+@media (prefers-reduced-motion:reduce){.spark{animation:none}}
+@media (max-width:640px){.logo-wrap{padding:0 26px}.spark.s1{width:22px}.spark.s4{width:24px}.spark.s2,.spark.s5{width:12px}.spark.s3,.spark.s6{width:16px}}
 </style>
 </head>
 <body>
@@ -116,7 +127,7 @@ footer .info{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
 <section id="top" class="hero">
 <div class="wrap">
 <div class="hero-text">
-<p class="hero-name script" aria-hidden="true">Designs by Alayna</p>
+<div class="logo-wrap"><svg class="spark s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><svg class="spark s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><svg class="spark s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><svg class="spark s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><svg class="spark s5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><svg class="spark s6" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7.2 16.8 11.2 24 12C16.8 12.8 12.8 16.8 12 24C11.2 16.8 7.2 12.8 0 12C7.2 11.2 11.2 7.2 12 0Z"/></svg><p class="hero-name script" aria-hidden="true">Designs by Alayna</p></div>
 <div class="hero-rule"></div>
 <p class="eyebrow">Home · Party · Holiday Staging</p>
 <h1>Every room, styled for the moments that matter.</h1>
